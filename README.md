@@ -4,6 +4,7 @@ I'm a cybersecurity student who enjoys learning new things, solving problems and
 My interests include identity and access management, cloud security, threat detection and automation.
 
 🛠️ Projects
+
 KiertoIAM
 An IAM training simulator I developed while studying Microsoft Entra ID. Includes 25 interactive exercises with automated feedback.
 JavaScript · HTML · CSS · Python · Playwright
@@ -14,10 +15,12 @@ An AI-assisted application for discovering job opportunities, evaluating their s
 React · TypeScript · Node.js · Express · Google Gemini · Zod
 
 🎓 Microsoft Applied Skills
+
 - Get started with identities and access using Microsoft Entra
 - Defend against cyberthreats with Microsoft Defender XDR
 
 🤖 Working with AI
+
 I use AI throughout my studies and projects, from exploring ideas and generating code to testing and troubleshooting. Much of my learning comes from questioning the results and understanding why something works or doesn't.
 <!---
 JoonasIlomaki/JoonasIlomaki is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
