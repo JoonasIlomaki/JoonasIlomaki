@@ -9,11 +9,13 @@ My interests include identity and access management, cloud security, threat dete
 🛠️ Projects
 
 KiertoIAM
+
 An IAM training simulator I developed while studying Microsoft Entra ID. Includes 25 interactive exercises with automated feedback.
 JavaScript · HTML · CSS · Python · Playwright
 Live demo · Latest release
 
 Career Intelligence Agent
+
 An AI-assisted application for discovering job opportunities, evaluating their suitability and tracking applications, with a focus on security and data validation.
 React · TypeScript · Node.js · Express · Google Gemini · Zod
 
